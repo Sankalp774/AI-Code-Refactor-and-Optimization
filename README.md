@@ -1,5 +1,7 @@
 # RefactorAI [GENARTION 2 UPGRADE]
 
+![AI-Code-Refactor-and-Optimization project poster](docs/artwork/project-poster.png)
+
 > **Created:** (2026-03-21)  
 > **Latest update:** (2026-07-22) — RefactorAI Gen-2 full-stack product metadata (FastAPI + React + Docker + Ollama/Groq)
 
